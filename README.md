@@ -1,3 +1,5 @@
+
+
 # OmniClone
 
 **OmniClone** is a whole-body humanoid teleoperation system designed for affordable, reproducible, and versatile robot control across diverse operator body shapes and task scenarios.
@@ -34,7 +36,7 @@ OmniClone takes a systematic perspective to develop an affordable, robust, and v
 - [Optional Onboard Setup](#optional-onboard-setup)
 - [Network Setup](#network-setup)
 - [Run OmniClone](#run-omniclone)
-- [Documentation and Related Projects](#documentation-and-related-projects)
+- [Related Projects](#related-projects)
 - [License](#license)
 - [Citation](#citation)
 - [Acknowledgements](#acknowledgements)
